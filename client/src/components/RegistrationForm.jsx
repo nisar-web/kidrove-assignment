@@ -49,7 +49,7 @@ function RegistrationForm() {
       setLoading(true);
 
       const response = await axios.post(
-        "http://localhost:5000/api/enquiry",
+        "https://kidrove-api-hafe.onrender.com/api/enquiry",
         formData
       );
 
